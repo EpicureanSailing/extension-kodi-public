@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<addons>
+<addon id="plugin.video.extensionkodi" name="Extension Kodi" version="0.1.6" provider-name="extension-kodi">
+  <requires>
+    <import addon="xbmc.python" version="3.0.0"/>
+  </requires>
+  <extension point="xbmc.python.pluginsource" library="main.py">
+    <provides>video</provides>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="fr_FR">Liste des liens au clic sur Lecture, pour un serveur Jellyfin</summary>
+    <description lang="fr_FR">Parcourt un serveur Jellyfin sans copier sa bibliothèque dans Kodi. Au clic sur Lecture, affiche la liste des liens (résolution, HDR, audio, taille) et lit le flux choisi sans conversion. Renvoie la position de lecture au serveur.</description>
+    <platform>all</platform>
+    <license>MIT</license>
+    <source>https://github.com/EpicureanSailing/extension-kodi-public</source>
+  </extension>
+</addon>
+<addon id="repository.extensionkodi" name="Dépôt Extension Kodi" version="1.0.1" provider-name="extension-kodi">
+  <requires>
+    <import addon="xbmc.addon" version="12.0.0"/>
+  </requires>
+  <extension point="xbmc.addon.repository" name="Dépôt Extension Kodi">
+    <dir>
+      <info compressed="false">https://epicureansailing.github.io/extension-kodi-public/addons.xml</info>
+      <checksum>https://epicureansailing.github.io/extension-kodi-public/addons.xml.md5</checksum>
+      <datadir zip="true">https://epicureansailing.github.io/extension-kodi-public</datadir>
+    </dir>
+  </extension>
+  <extension point="xbmc.addon.metadata">
+    <summary lang="fr_FR">Dépôt de l'extension Kodi pour Jellyfin</summary>
+    <description lang="fr_FR">Permet d'installer et de mettre à jour l'extension depuis Kodi.</description>
+    <platform>all</platform>
+  </extension>
+</addon>
+</addons>
