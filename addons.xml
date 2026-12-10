@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <addons>
-<addon id="plugin.video.extensionkodi" name="Extension Kodi" version="0.1.9" provider-name="extension-kodi">
+<addon id="plugin.video.extensionkodi" name="Extension Kodi" version="0.1.10" provider-name="extension-kodi">
   <requires>
     <import addon="xbmc.python" version="3.0.0"/>
   </requires>
